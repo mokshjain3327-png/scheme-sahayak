@@ -1,9 +1,10 @@
-package com.sahayak.backend.api;
+package com.sahayak.backend.catalogue;
 
 import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.get;
 import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.jsonPath;
 import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.status;
 
+import com.sahayak.backend.api.SchemeController;
 import com.sahayak.backend.catalogue.SchemeCatalogue;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
