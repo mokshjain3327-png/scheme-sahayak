@@ -1,0 +1,65 @@
+{
+  "schemes": [
+    {
+      "schemeId": "post_matric_sc",
+      "name": "Post-Matric Scholarship for SC Students",
+      "department": "Ministry of Social Justice and Empowerment (implemented in Maharashtra via MahaDBT)",
+      "lastVerified": "2026-12-15",
+      "sourceUrl": "https://scholarships.gov.in",
+      "rules": [
+        {"ruleId": "category_sc", "field": "category", "operator": "EQ", "value": "SC",
+          "ruleText": "Student must belong to the Scheduled Caste (SC) category.",
+          "sourceUrl": "https://scholarships.gov.in"},
+        {"ruleId": "income_le_250k", "field": "family_income", "operator": "LE", "value": 250000,
+          "ruleText": "Parent or guardian annual income must be Rs 2,50,000 or less.",
+          "sourceUrl": "https://scholarships.gov.in"}
+      ],
+      "documents": [
+        {"docId": "caste_certificate", "name": "SC caste certificate",
+          "notes": "Issued by the competent authority.", "required": true,
+          "sourceUrl": "https://scholarships.gov.in"},
+        {"docId": "income_certificate", "name": "Income certificate of parent or guardian",
+          "notes": "Issued by the Tahsildar. Must be valid for the application year.", "required": true,
+          "sourceUrl": "https://scholarships.gov.in"},
+        {"docId": "domicile_certificate", "name": "Domicile certificate",
+          "notes": "Proves residence in the state.", "required": true,
+          "sourceUrl": "https://scholarships.gov.in"},
+        {"docId": "admission_proof", "name": "Admission or enrolment proof",
+          "notes": "For a recognised post-matric course.", "required": true,
+          "sourceUrl": "https://scholarships.gov.in"},
+        {"docId": "previous_marksheet", "name": "Previous year marksheet",
+          "notes": "Needed for renewal applications.", "required": false,
+          "sourceUrl": "https://scholarships.gov.in"},
+        {"docId": "bank_account", "name": "Bank account linked to Aadhaar",
+          "notes": "Account must be in the student's name.", "required": true,
+          "sourceUrl": "https://scholarships.gov.in"}
+      ]
+    },
+    {
+      "schemeId": "pm_kisan",
+      "name": "PM-KISAN",
+      "department": "Ministry of Agriculture and Farmers Welfare",
+      "lastVerified": "2026-12-15",
+      "sourceUrl": "https://pmkisan.gov.in",
+      "rules": [
+        {"ruleId": "landholding_farmer", "field": "land_owned", "operator": "EQ", "value": true,
+          "ruleText": "Applicant must be a landholding farmer family.",
+          "sourceUrl": "https://pmkisan.gov.in"},
+        {"ruleId": "not_income_tax_payer", "field": "is_income_tax_payer", "operator": "EQ", "value": false,
+          "ruleText": "Income tax payers are excluded. If this is not known, it needs verification.",
+          "sourceUrl": "https://pmkisan.gov.in"}
+      ],
+      "documents": [
+        {"docId": "land_record", "name": "Land ownership record",
+          "notes": "For Maharashtra, the 7/12 extract is commonly used.", "required": true,
+          "sourceUrl": "https://pmkisan.gov.in"},
+        {"docId": "aadhaar", "name": "Aadhaar number",
+          "notes": "Must match the name in land records.", "required": true,
+          "sourceUrl": "https://pmkisan.gov.in"},
+        {"docId": "bank_account", "name": "Bank account linked to Aadhaar",
+          "notes": "Required for direct benefit transfer.", "required": true,
+          "sourceUrl": "https://pmkisan.gov.in"}
+      ]
+    }
+  ]
+}
